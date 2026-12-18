@@ -4,8 +4,6 @@ An end-to-end NLP pipeline that reads consumer complaints about financial produc
 
 Built for **M508 Big Data Analytics** (Gisma University of Applied Sciences).
 
-**Author:** [Your name] · Student ID: [ID]
-
 ---
 
 ## Results at a glance
